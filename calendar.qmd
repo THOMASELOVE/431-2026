@@ -27,11 +27,11 @@ Class | Day | Date | Details
 [Class 23](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class23) | TU | 2026-11-17 | Multiple Linear Regression, 5 ([TEL](https://thomaselove.github.io/431-book/) 20-22)
 **deadline** | **W** | 2026-11-18 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 23 due <br> **Noon**: [Lab 7](https://github.com/THOMASELOVE/431-labs-2026/tree/main/lab7) due to Canvas
 [Class 24](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class24) | TH | 2026-11-19 | Multiple Linear Regression, 6 ([TEL](https://thomaselove.github.io/431-book/) 20-22) 
--- | F | 2026-11-20 | **5 PM** [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026)  made available
+-- | F | 2026-11-20 | **5 PM** [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026/blob/main/quiz2.md)  made available
 -- | TU | 2026-11-24 | Thanksgiving (no 431 today; CWRU is in session)
 -- | TH | 2026-11-26 | CWRU Thanksgiving Break (no 431 today)
 **deadline** | **M** | 2026-11-30 | **Noon**: [Project B revised plan](https://tinyurl.com/431-2026-revised-projB-plan) due at Noon for [those asked to do it](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB)
-**deadline** | **M** | 2026-11-30 | **4 PM**: [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026) Answer Form is due
+**deadline** | **M** | 2026-11-30 | **4 PM**: [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026/blob/main/quiz2.md) Answer Form is due
 *reading* | -- | by Quiz 2 | Spiegelhalter, rest of book (Chapters 4, 6, 14)
 
 ## December
