@@ -12,35 +12,13 @@ Readings come from:
 - **TEL**: Dr. Love's course book, entitled [Applied Statistics and R Foundations for 431](https://thomaselove.github.io/431-book/)
 
 
-## November
-
-Class | Day | Date | Details
-:-----: | :---: | ---------- | ----------------------------
--- | TU | 2026-11-03 | Election Day (no 431 today; CWRU is in session)
-**deadline** | **W** | 2026-11-04 | **Noon**: [Lab 5](https://github.com/THOMASELOVE/431-labs-2026/tree/main/lab5) due via email to Dr. Love
-[Class 20](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class20) | TH | 2026-11-05 | Multiple Linear Regression, 2 ([TEL](https://thomaselove.github.io/431-book/) 19-20)
-*reading* | -- | by Class 21 | Spiegelhalter, Chapters 12-13
-**deadline** | **Sa** | 2026-11-07 | **9 AM**: [Project B](https://thomaselove.github.io/431-projectB-2026/) [Registration Form](https://thomaselove.github.io/431-projectB-2026/register.html) now due.
-[Class 21](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class21) | TU | 2026-11-10 | Multiple Linear Regression, 3 ([TEL](https://thomaselove.github.io/431-book/) 19-21)
-**deadline** | **W** | 2026-11-11 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 21 due <br> **Noon**: [Lab 6](https://github.com/THOMASELOVE/431-labs-2026/tree/main/lab6) due to Canvas
-[Class 22](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class22) | TH | 2026-11-12 | Multiple Linear Regression, 4 ([TEL](https://thomaselove.github.io/431-book/) 19-22)
-[Class 23](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class23) | TU | 2026-11-17 | Multiple Linear Regression, 5 ([TEL](https://thomaselove.github.io/431-book/) 20-22)
-**deadline** | **W** | 2026-11-18 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 23 due <br> **Noon**: [Lab 7](https://github.com/THOMASELOVE/431-labs-2026/tree/main/lab7) due to Canvas
-[Class 24](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class24) | TH | 2026-11-19 | Multiple Linear Regression, 6 ([TEL](https://thomaselove.github.io/431-book/) 20-22) 
--- | F | 2026-11-20 | **5 PM** [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026/blob/main/quiz2.md)  made available
--- | TU | 2026-11-24 | Thanksgiving (no 431 today; CWRU is in session)
--- | TH | 2026-11-26 | CWRU Thanksgiving Break (no 431 today)
-**deadline** | **M** | 2026-11-30 | **Noon**: [Project B revised plan](https://tinyurl.com/431-2026-revised-projB-plan) due at Noon for [those asked to do it](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB)
-**deadline** | **M** | 2026-11-30 | **4 PM**: [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026/blob/main/quiz2.md) Answer Form is due
-*reading* | -- | by Quiz 2 | Spiegelhalter, rest of book (Chapters 4, 6, 14)
-
 ## December
 
 Class | Day | Date | Details
 :-----: | :---: | ---------- | ----------------------------
-[Class 25](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class25) | TU | 2026-12-01 | To Be Announced
+[Class 25](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class25) | TU | 2026-12-01 | Quiz 1 discussion, Several Useful Ideas
 **deadline** | **W** | 2026-12-02 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 25 due
-[Class 26](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class26) | TH | 2026-12-03 | Final Class
+[Class 26](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class26) | TH | 2026-12-03 | Final Class: Moving Forward
 -- | TH | 2026-12-03 | [Project B](https://thomaselove.github.io/431-projectB-2026/) presentations, Day 1 <br> [Schedule is here](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB) and Zoom information is on our Shared Drive
 -- | F | 2026-12-04 | [Project B](https://thomaselove.github.io/431-projectB-2026/) presentations, Day 2 <br> [Schedule is here](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB) and Zoom information is on our Shared Drive
 -- | M | 2026-12-07 | [Project B](https://thomaselove.github.io/431-projectB-2026/) presentations, Day 3 <br> [Schedule is here](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB) and Zoom information is on our Shared Drive
@@ -103,6 +81,28 @@ Class | Day | Date | Details
 [Class 18](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class18) | TU | 2026-10-27 | Two-Factor Analysis of Variance ([TEL](https://thomaselove.github.io/431-book/) 18)
 **deadline** | **W** | 2026-10-28 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 18 due
 [Class 19](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class19) | TH | 2026-10-29 | Multiple Linear Regression, 1 ([TEL](https://thomaselove.github.io/431-book/) 19)
+
+## November
+
+Class | Day | Date | Details
+:-----: | :---: | ---------- | ----------------------------
+-- | TU | 2026-11-03 | Election Day (no 431 today; CWRU is in session)
+**deadline** | **W** | 2026-11-04 | **Noon**: [Lab 5](https://github.com/THOMASELOVE/431-labs-2026/tree/main/lab5) due via email to Dr. Love
+[Class 20](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class20) | TH | 2026-11-05 | Multiple Linear Regression, 2 ([TEL](https://thomaselove.github.io/431-book/) 19-20)
+*reading* | -- | by Class 21 | Spiegelhalter, Chapters 12-13
+**deadline** | **Sa** | 2026-11-07 | **9 AM**: [Project B](https://thomaselove.github.io/431-projectB-2026/) [Registration Form](https://thomaselove.github.io/431-projectB-2026/register.html) now due.
+[Class 21](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class21) | TU | 2026-11-10 | Multiple Linear Regression, 3 ([TEL](https://thomaselove.github.io/431-book/) 19-21)
+**deadline** | **W** | 2026-11-11 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 21 due <br> **Noon**: [Lab 6](https://github.com/THOMASELOVE/431-labs-2026/tree/main/lab6) due to Canvas
+[Class 22](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class22) | TH | 2026-11-12 | Multiple Linear Regression, 4 ([TEL](https://thomaselove.github.io/431-book/) 19-22)
+[Class 23](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class23) | TU | 2026-11-17 | Multiple Linear Regression, 5 ([TEL](https://thomaselove.github.io/431-book/) 20-22)
+**deadline** | **W** | 2026-11-18 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 23 due <br> **Noon**: [Lab 7](https://github.com/THOMASELOVE/431-labs-2026/tree/main/lab7) due to Canvas
+[Class 24](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class24) | TH | 2026-11-19 | Multiple Linear Regression, 6 ([TEL](https://thomaselove.github.io/431-book/) 20-22) 
+-- | F | 2026-11-20 | **5 PM** [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026/blob/main/quiz2.md)  made available
+-- | TU | 2026-11-24 | Thanksgiving (no 431 today; CWRU is in session)
+-- | TH | 2026-11-26 | CWRU Thanksgiving Break (no 431 today)
+**deadline** | **M** | 2026-11-30 | **Noon**: [Project B revised plan](https://tinyurl.com/431-2026-revised-projB-plan) due at Noon for [those asked to do it](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB)
+**deadline** | **M** | 2026-11-30 | **4 PM**: [Quiz 2](https://github.com/THOMASELOVE/431-quiz-2026/blob/main/quiz2.md) Answer Form is due
+*reading* | -- | by Quiz 2 | Spiegelhalter, rest of book (Chapters 4, 6, 14)
 
 
 ## Getting Help
