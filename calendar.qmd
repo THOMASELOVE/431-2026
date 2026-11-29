@@ -16,8 +16,7 @@ Readings come from:
 
 Class | Day | Date | Details
 :-----: | :---: | ---------- | ----------------------------
-[Class 25](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class25) | TU | 2026-12-01 | Quiz 1 discussion, Several Useful Ideas
-**deadline** | **W** | 2026-12-02 | **Noon**: [Minute Paper](https://github.com/THOMASELOVE/431-minute-2026) after Class 25 due
+[Class 25](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class25) | TU | 2026-12-01 | CANCELLED (Dr. Love has COVID)
 [Class 26](https://github.com/THOMASELOVE/431-classes-2026/tree/main/class26) | TH | 2026-12-03 | Final Class: Moving Forward
 -- | TH | 2026-12-03 | [Project B](https://thomaselove.github.io/431-projectB-2026/) presentations, Day 1 <br> [Schedule is here](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB) and Zoom information is on our Shared Drive
 -- | F | 2026-12-04 | [Project B](https://thomaselove.github.io/431-projectB-2026/) presentations, Day 2 <br> [Schedule is here](https://github.com/THOMASELOVE/431-classes-2026/tree/main/projectB) and Zoom information is on our Shared Drive
