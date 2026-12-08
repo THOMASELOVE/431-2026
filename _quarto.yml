@@ -7,7 +7,7 @@ website:
   announcement: 
     icon: calendar-check
     dismissable: true
-    content: "Remaining Project B presentations are 2026-12-07 and 2026-12-08. Everything is due 2026-12-11."
+    content: "Remaining Project B presentations are 2026-12-08. Everything is due 2026-12-11."
     type: info
     position: below-navbar
   margin-header: |
